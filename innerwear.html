@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title> Inner Wear - Women - Shop - Gene Martino</title>
+        <link rel="shortcut icon" type="webp" href="logo.webp">
+    </head>
+<body>
+
+    <style type="text/css"/>* This is a comment only - Use this as notes/reminders. index.html style*/
+
+/*This is For Body Styling*/
+       
+* This is a comment only - Use this as notes/reminders. index.html style*/
+
+/*This is For Body Styling*/
+        body {
+            font-family: helvetica
+            margin: 0;
+            padding: 0;
+            background-color: lightcyan;
+            color: #333;
+        }
+
+        /*This is For Header Styling*/
+        
+        header {
+            background-color:#1E90FF;
+            color: #000;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            border-radius: 40px;
+        }
+        nav {
+            background-color: white;            
+            padding: 10px;
+            text-align: center;
+            border-radius: 20px;         
+        }
+        nav a {
+            margin: 0 15px;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav button {
+            font-family: sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            background: lightskyblue;
+            width: 200px;
+            padding: 10px;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+            color: #000;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            -webkit-transition-duration: 0.3s;
+            transition-duration: 0.3s;
+            -webkit-transition-property: box-shadow, transform;
+            transition-property: box-shadow, transform;
+
+        }
+
+        nav button:hover{
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+        }
+
+        .search-bar{
+            position: sticky;
+            top: 0%;
+        }
+
+        .search-bar input{
+            display: flex;
+            align-items: left;
+            margin-left: 5px;
+            width: 150px;
+            font-size: 15px;
+            padding: 10px;
+            border-radius: 20px;
+            border: 1px solid;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+         .search-bar input:focus{
+            width: 200px;
+         }
+
+
+
+         .cate {
+            text-align: center;
+            outline-color: black;
+        }
+
+
+        .cate ul {
+            display: inline-flex;
+            list-style: none;
+            color: #fff;
+        }
+
+        .cate ul li {
+            width: 120px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        .cate ul li:hover{
+             box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            -webkit-transform: scale(1.0);
+            transform: scale(1.0); 
+        }
+
+        .cate ul li a {
+            text-decoration: none;
+            color: #000;
+        }
+
+        .active, .cate ul li:hover {
+            background-color: deepskyblue;
+        }
+
+        .sub-cate {
+            display: none;
+        }
+
+        .cate ul li:hover .sub-cate{
+            display: block;
+            position: absolute;
+            background: rgb(135, 206, 250);
+            margin-top: 15px;
+            margin-left: -15px;
+        }
+
+        .cate ul li:hover .sub-cate ul {
+            display: block;
+            margin: 10px;
+        }
+
+         .cate ul li:hover .sub-cate ul li {
+            width: 100px;
+            padding: 8px;
+            border-bottom: 0px dotted #fff;
+            background: lightskyblue;
+            border-radius: 15px;
+            text-align: center;
+         }
+
+         .iw {
+           display: flex;
+           justify-content: center;
+           align-content: center;
+           align-items: center;
+           margin-left: 50px;
+           margin-right: 50px;
+           margin:75px 295px;
+           outline-color: black;
+
+        }
+
+        .iw button {
+            background-color: transparent;
+            font-size: 20px;
+            padding: 5px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            border: solid 1px;
+            margin-top: 5px;
+            width: 500px;
+        }
+
+        .iw div {
+            text-align: center;
+             margin: 20px;
+            outline-color: black;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            -webkit-transition-duration: 0.3s;
+            transition-duration: 0.3s;
+            -webkit-transition-property: box-shadow, transform;
+            transition-property: box-shadow, transform;
+        }
+
+        .iw div:hover {
+           box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            -webkit-transform: scale(1.0);
+            transform: scale(1.0); 
+        }
+
+
+        h1 {
+            font-size: 60px;
+            font-family: verdana sans-serif;
+            color: darkred;
+        }
+
+
+
+         footer{ 
+        background-color: #1E90FF; 
+        text-align: center;
+         margin-bottom: -25px;
+        }
+  
+
+    </style>
+
+    <header>
+    <a href="index.html"><img src="logo.webp" alt="logo"></a>           
+</header>
+
+<nav>
+
+    <a href="index.html"><button>Home</button></a>
+
+    <a href="shop.html"><button>Shop</button></a>
+
+
+    <a href="aboutus.html"><button>About us</button></a>
+
+
+    <a href="contact.html"><button>Contact</button></a>
+
+</nav>
+
+        <div class="search-bar"> 
+              <input type="search" placeholder="Search.."> 
+        </div>
+
+<div class="cate">
+    <ul>      
+         <li class="active"><a href="men.html">MEN</a></li>
+         <li class="active"><a href="">WOMEN</a><div class="sub-cate">
+            <ul>
+                <li><a href="bajukurung.html">BAJU KURUNG</a></li>
+                <li><a href="innerwear.html">INNER WEAR</a></li>
+                <li><a href="akadnikahseries.html">AKAD NIKAH SERIES</a></li>
+                <li><a href="plussize.html">PLUS SIZE</a></li>
+                <li><a href="casualwear.html">CASUAL WEAR</a></li>
+                <li><a href="pantsuitset.html">PANT SUIT SET</a></li>
+                <li><a href="hijab.html">HIJAB</a></li>
+            </ul></li>
+        
+       
+        </ul></div>
+
+
+<center><h1>INNER WEAR</h1></center>
+<div class="iw">
+    <div><img src="iw.jpg"><p>Gene Martino Innerwear Short Sleeve Top 005</p><strong>RM 49.00</strong><button>Add to Cart</button></div>
+    <div><img src="iw2.jpg"><p>Gene Martino Long Sleeve Innerwear Turtle Neck 003</p><strong>RM 49.00</strong><button>Add to Cart</button></div>
+</div>
+<div class="iw">
+    <div><img src="iw3.jpg"><p>Gene Martino Sleeveless Innerwear Turtle Neck 002</p><strong>RM 39.00</strong><button>Add to Cart</button></div>
+    <div><img src="iw4.jpg"><p>Gene Martino Innerwear Camisole 004</p><strong>RM 39.00</strong><button>Add to Cart</button></div>
+</div>
+
+
+
+<center><footer><p>&copy; 2024 Gene Martino. All rights reserved.</p></footer></center>
+
+ </body>
+ </html>

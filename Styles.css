@@ -1,0 +1,252 @@
+//* This is a comment only - Use this as notes/reminders. index.html style*/
+
+/*This is For Body Styling*/
+       
+* This is a comment only - Use this as notes/reminders. index.html style*/
+
+/*This is For Body Styling*/
+        body {
+            font-family: helvetica
+            margin: 0;
+            padding: 0;
+            background-color: lightcyan;
+            color: #333;
+        }
+
+        /*This is For Header Styling*/
+        
+        header {
+            background-color:#1E90FF;
+            color: #000;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            border-radius: 40px;
+        }
+        nav {
+            background-color:lightcyan ;
+            padding: 10px;
+            text-align: center;
+            border-radius: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav button{
+            font-family: sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            background: lightskyblue;
+            width: 200px;
+            padding: 10px;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+            color: #000;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            -webkit-transition-duration: 0.3s;
+            transition-duration: 0.3s;
+            -webkit-transition-property: box-shadow, transform;
+            transition-property: box-shadow, transform;
+
+        }
+
+        nav button:hover{
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+        }
+
+       .intro {
+  height: 30vh;
+  display: grid;
+  place-items: center;
+}
+
+.typing {
+  width: 80ch;
+  animation: typing 6s steps(30), blink infinite;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: center;
+  font-family: sans-serif;
+  color: #000;
+  font-size: 2em;
+}
+
+@keyframes typing {
+  from {
+    width: 0
+  }
+}
+    
+@keyframes blink {
+  50% {
+    border-color: transparent
+  }
+}
+
+        .btn {
+            font-family: sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            background: #1E90FF;
+            width: 200px;
+            margin-top: 20px;
+            margin-bottom: 50px;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+            color: #fff;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            -webkit-transition-duration: 0.3s;
+            transition-duration: 0.3s;
+            -webkit-transition-property: box-shadow, transform;
+            transition-property: box-shadow, transform;
+
+        }
+
+        .btn:hover {
+             box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+        }
+
+        .btn a {
+            text-decoration: none;
+        }
+           
+        #slider {   
+   margin: 0 auto;
+   width: 530px;
+   max-width: 100%;
+   text-align: center;
+}
+#slider input[type=radio] {
+   display: none;
+}
+#slider label {
+   cursor:pointer;
+   text-decoration: none;
+}
+#slides {
+   padding: 10px;
+   border: 3px solid #ccc;
+   background: #fff;
+   position: relative;
+   z-index: 1;
+}
+#overflow {
+   width: 100%;
+   overflow: hidden;
+}
+#slide1:checked ~ #slides .inner {
+   margin-left: 0;
+}
+#slide2:checked ~ #slides .inner {
+   margin-left: -100%;
+}
+#slide3:checked ~ #slides .inner {
+   margin-left: -200%;
+}
+#slide4:checked ~ #slides .inner {
+   margin-left: -300%;
+}
+#slides .inner {
+   transition: margin-left 800ms cubic-bezier(0.770, 0.000, 0.175, 1.000);
+   width: 400%;
+   line-height: 0;
+   height: 450px;
+}
+#slides .slide {
+   width: 25%;
+   float:left;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100%;
+   color: darkblue;
+}
+#slides .slide_1 {
+   background: url(https://b2685754.smushcdn.com/2685754/wp-content/uploads/2024/07/MA666SU-91-Winter-Grey-4-500x500.jpg?lossy=0&strip=1&webp=1);
+}
+#slides .slide_2 {
+   background: url(https://b2685754.smushcdn.com/2685754/wp-content/uploads/2023/02/2fc14eb045e8bc4470504bfeaaa10aff-500x500.jpeg?lossy=0&strip=1&webp=1);
+}
+#slides .slide_3 {
+   background: url(https://b2685754.smushcdn.com/2685754/wp-content/uploads/2023/07/Gene-Martino-Taaib-and-Taaibah-Sedondon-1091FA-86-Pastel-Teal-500x500.jpg?lossy=0&strip=1&webp=1);
+}
+#slides .slide_4 {
+   background: url(https://b2685754.smushcdn.com/2685754/wp-content/uploads/2024/09/156abe8a92510410515b203c234f4961-500x500.jpeg?lossy=0&strip=1&webp=1);
+}
+
+#bullets {
+   margin: 10px 0 0;
+   text-align: center;
+}
+#bullets label {
+   display: inline-block;
+   width: 10px;
+   height: 10px;
+   border-radius:100%;
+   background: #ccc;
+   margin: 0 10px;
+}
+#slide1:checked ~ #bullets label:nth-child(1),
+#slide2:checked ~ #bullets label:nth-child(2),
+#slide3:checked ~ #bullets label:nth-child(3),
+#slide4:checked ~ #bullets label:nth-child(4) {
+    background: #444;
+}
+@media screen and (max-width: 900px) {
+   #slide1:checked ~ #controls label:nth-child(2),
+   #slide2:checked ~ #controls label:nth-child(3),
+   #slide3:checked ~ #controls label:nth-child(4),
+   #slide4:checked ~ #controls label:nth-child(1),
+   #slide1:checked ~ #controls label:nth-last-child(2),
+   #slide2:checked ~ #controls label:nth-last-child(3),
+   #slide3:checked ~ #controls label:nth-last-child(4),
+   #slide4:checked ~ #controls label:nth-last-child(1) {
+      
+   }
+   #slides {
+      max-width: calc(100% - 140px);
+      margin: 0 auto;
+   }
+}
+    
+
+
+        .container {
+           display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100px;
+            
+        }
+        .container div {
+            height:70px;
+            width: 335px;
+            background: lightskyblue;
+            margin: 60px;
+            align-items: center;
+            text-align: center;
+            border-radius: 40px; 
+        }
+
+        
+
+        footer{ 
+        background-color: #1E90FF; 
+        text-align: center;
+         margin-bottom: -25px;
+        }
